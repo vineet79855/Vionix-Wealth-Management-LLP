@@ -9,7 +9,7 @@ const PMS = () => {
     threshold: 0.1,
   });
 
-  const benefits = [
+  const benefits =  [
     {
       icon: Brain,
       title: 'Intelligent Decision Making',
